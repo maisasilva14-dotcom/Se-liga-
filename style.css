@@ -1,0 +1,21 @@
+body {
+    background-color: black;
+}
+
+h1, h2 { 
+  color: #ffffff;
+  text-align: center;
+}
+
+l1 {
+    color: #ffffff
+    font:size: 20px;
+    text:align: center;
+    list-style-type: none;
+}
+
+.ing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
