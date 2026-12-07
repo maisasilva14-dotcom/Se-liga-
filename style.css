@@ -8,13 +8,13 @@ h1, h2 {
 }
 
 l1 {
-    color: #ffffff
+    color: #ffffff;
     font:size: 20px;
     text:align: center;
     list-style-type: none;
 }
 
-.ing {
+.img {
     display: flex;
     justify-content: center;
     align-items: center;
